@@ -1,0 +1,6 @@
+{
+  "name": "צבע במספר — מחולל דפי צביעה לילדים",
+  "description": "הפיכת כל תמונה לדף צביעה ממוספר עם מקרא צבעים עליון, ייצוא איכותי ל-PDF וצביעה אינטראקטיבית על המסך במחשב ובטלפון.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
